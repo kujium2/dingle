@@ -1,0 +1,25 @@
+{
+    "name": "Robert Martin",
+    "age": 87,
+    "address": {
+        "street": "Hall Ranch",
+        "city": "South Kaylachester",
+        "state": "Arkansas",
+        "zip": "05329"
+    },
+    "contact": {
+        "phone": "780.847.3892x842",
+        "servicePhone": "800605188"
+    },
+    "birthday": "1938-26-01",
+    "ip": "89.150.6.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Help part pretty top huge soldier. Attack all individual talk nature. Politics various green he sign quickly special.",
+        "bio": "Project bank drive should increase expert however. Mind painting seem idea cell soon.\nWhatever still woman. Discuss most explain too different evening city. Each popular yard. Road risk lose book."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
