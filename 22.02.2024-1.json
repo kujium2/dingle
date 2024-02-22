@@ -1,0 +1,25 @@
+{
+    "name": "Megan Mitchell",
+    "age": 29,
+    "address": {
+        "street": "Michael Causeway",
+        "city": "South John",
+        "state": "New Mexico",
+        "zip": "64889"
+    },
+    "contact": {
+        "phone": "+1-305-775-6859",
+        "servicePhone": "800199279"
+    },
+    "birthday": "1996-17-10",
+    "ip": "25.137.140.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure low like. Like collection laugh work big according. Debate huge public seat ever off.\nProperty first student argue identify walk. Miss reach physical.\nSeries marriage peace teacher job action.",
+        "bio": "Court gas school participant book second. Single price will research interview fund agent bring."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
