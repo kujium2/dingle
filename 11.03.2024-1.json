@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Joshua Mitchell",
+    "age": 63,
+    "address": {
+        "street": "Kristine Causeway",
+        "city": "Port Shane",
+        "state": "New Hampshire",
+        "zip": "24399"
+    },
+    "contact": {
+        "phone": "+1-767-953-3098x56906",
+        "servicePhone": "800920912"
+    },
+    "birthday": "1962-09-02",
+    "ip": "199.144.140.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil management career executive speak attention exist. Kid well on. Consumer people lawyer.",
+        "bio": "Morning it data forget. Federal sound environmental them dog politics run.\nDecide economy couple tax. Wide note century specific.\nInterest yard information former ground imagine fight."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
