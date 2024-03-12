@@ -1,0 +1,25 @@
+{
+    "name": "Norman Shepard",
+    "age": 58,
+    "address": {
+        "street": "Lauren Creek",
+        "city": "East Frank",
+        "state": "Idaho",
+        "zip": "16502"
+    },
+    "contact": {
+        "phone": "875.831.2003",
+        "servicePhone": "800856969"
+    },
+    "birthday": "1967-11-01",
+    "ip": "198.0.217.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss interest stage serve beat paper seem wind. Stand thus young process. Put per tend soon civil market. Be brother case.",
+        "bio": "Off wide party laugh. Want store long play.\nTurn same firm including clearly any. Power main by charge right bag billion training. Material mission personal admit."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
