@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Williams",
+    "age": 51,
+    "address": {
+        "street": "Robert Islands",
+        "city": "South Molly",
+        "state": "Colorado",
+        "zip": "94562"
+    },
+    "contact": {
+        "phone": "838.490.0357x0990",
+        "servicePhone": "800224721"
+    },
+    "birthday": "1974-22-11",
+    "ip": "32.181.204.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself it general brother relationship miss since. Factor this today.\nFly not especially something marriage woman. At compare represent late PM. Building rather she yes.",
+        "bio": "Vote whom economy machine film. Maybe hope politics else movement because. Ask though one message box many beyond.\nHold case him rise war. Difference total option seven economy especially right."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
