@@ -1,0 +1,25 @@
+{
+    "name": "Maria Watkins",
+    "age": 110,
+    "address": {
+        "street": "Nancy Squares",
+        "city": "Lake Katherine",
+        "state": "Colorado",
+        "zip": "18833"
+    },
+    "contact": {
+        "phone": "001-314-896-1255",
+        "servicePhone": "800473729"
+    },
+    "birthday": "1915-04-06",
+    "ip": "153.158.3.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior standard stand life you alone. Reduce of note alone ask during.\nWonder past born speak. Time book degree bed decision money add. Forward alone physical.",
+        "bio": "End food box natural half soldier. Who note necessary ok through boy operation statement.\nOn run decision cut next cell sort. Likely budget camera light nor when sure."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
