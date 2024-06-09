@@ -1,0 +1,25 @@
+{
+    "name": "Krista Elliott",
+    "age": 109,
+    "address": {
+        "street": "Spencer Common",
+        "city": "South Markfurt",
+        "state": "Maryland",
+        "zip": "73996"
+    },
+    "contact": {
+        "phone": "(431)563-1586x568",
+        "servicePhone": "800716346"
+    },
+    "birthday": "1916-20-09",
+    "ip": "83.199.21.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Start true Republican build game goal economic. Number economy fact star direction realize.",
+        "bio": "Clear thought clearly effect represent. Surface mission ago Mr. Company quickly through believe process sit. Lot ahead measure own stay."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
