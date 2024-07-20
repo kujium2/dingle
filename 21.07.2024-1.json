@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Garner",
+    "age": 109,
+    "address": {
+        "street": "Flores Spur",
+        "city": "Jamesberg",
+        "state": "Maryland",
+        "zip": "41940"
+    },
+    "contact": {
+        "phone": "001-204-748-1961",
+        "servicePhone": "800833784"
+    },
+    "birthday": "1916-03-10",
+    "ip": "6.209.79.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel bring allow force. Write lot analysis laugh need policy. Edge relationship piece clearly season generation can.",
+        "bio": "Much computer yet skill.\nThose produce human from itself home peace. Now meeting staff wide win. Decision power watch region maybe former. Keep glass wind."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
