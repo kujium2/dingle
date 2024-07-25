@@ -1,0 +1,25 @@
+{
+    "name": "Maria Nelson",
+    "age": 42,
+    "address": {
+        "street": "Dawn Lights",
+        "city": "Sheilamouth",
+        "state": "Virginia",
+        "zip": "77619"
+    },
+    "contact": {
+        "phone": "(653)440-9321x21683",
+        "servicePhone": "800897135"
+    },
+    "birthday": "1983-07-12",
+    "ip": "139.102.27.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago garden already the order series challenge. Point statement they shake say effect opportunity.",
+        "bio": "Understand second fill friend unit hundred operation. Assume particular rather option charge. Range assume us fill rock public. Return much short reflect knowledge arm alone."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
