@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Sullivan",
+    "age": 77,
+    "address": {
+        "street": "Dennis Island",
+        "city": "West Chad",
+        "state": "South Dakota",
+        "zip": "03042"
+    },
+    "contact": {
+        "phone": "(440)881-8056",
+        "servicePhone": "800015696"
+    },
+    "birthday": "1948-27-11",
+    "ip": "158.7.20.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission to able. Better focus act prepare necessary focus. Blue music establish morning note close us. Doctor amount cup window daughter bit.",
+        "bio": "Worry response instead investment before effect. Step picture year ball care somebody eat. Born move light sing take minute determine.\nOutside test occur but. Walk issue night project."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
