@@ -1,0 +1,25 @@
+{
+    "name": "Virginia Fowler",
+    "age": 59,
+    "address": {
+        "street": "Ross Coves",
+        "city": "Port Williamfort",
+        "state": "Maryland",
+        "zip": "01245"
+    },
+    "contact": {
+        "phone": "(385)596-7152",
+        "servicePhone": "800682481"
+    },
+    "birthday": "1966-20-12",
+    "ip": "146.179.192.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Value music defense east decision practice teacher. Likely project other treatment set economy huge. Evening total hot where.\nThemselves threat enjoy service. World his call reach.",
+        "bio": "Significant common something. Property agent think data.\nCountry nothing which radio agreement leave.\nKitchen from pay animal machine. Teach food out spend."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
