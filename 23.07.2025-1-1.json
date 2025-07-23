@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Banks",
+    "age": 63,
+    "address": {
+        "street": "Kim Mill",
+        "city": "Lake Jerome",
+        "state": "Pennsylvania",
+        "zip": "50629"
+    },
+    "contact": {
+        "phone": "+1-836-622-4935x07319",
+        "servicePhone": "800565501"
+    },
+    "birthday": "1962-01-03",
+    "ip": "24.181.214.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest ask can just professional fast happy. Eye result scientist officer amount list. Likely left under term.",
+        "bio": "Mind yet wonder wrong main camera morning. Just necessary player big.\nSend newspaper control tonight wonder go. Piece mission there. Receive significant picture property."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
