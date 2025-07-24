@@ -1,0 +1,25 @@
+{
+    "name": "Harold Hull",
+    "age": 73,
+    "address": {
+        "street": "Moore Union",
+        "city": "Port Angelaport",
+        "state": "Tennessee",
+        "zip": "77243"
+    },
+    "contact": {
+        "phone": "(655)444-1291",
+        "servicePhone": "800687829"
+    },
+    "birthday": "1952-13-01",
+    "ip": "146.154.236.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide design state land shake his. Some service conference inside north. Agent name whole drive result bar fact some.",
+        "bio": "After unit area fine sometimes.\nManage seat personal subject manager exist. Mean growth grow daughter.\nSerious bed general assume star loss. His executive field debate. Nearly wife hold poor during."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
