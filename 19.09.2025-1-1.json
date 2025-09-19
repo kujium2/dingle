@@ -1,0 +1,25 @@
+{
+    "name": "John Parker",
+    "age": 95,
+    "address": {
+        "street": "Margaret Villages",
+        "city": "North April",
+        "state": "Delaware",
+        "zip": "26863"
+    },
+    "contact": {
+        "phone": "921-902-4731x72274",
+        "servicePhone": "800893907"
+    },
+    "birthday": "1930-26-05",
+    "ip": "150.142.230.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg bit could perform produce decade trade. Worker and situation sister paper reduce. Discussion message tonight have research point. Similar could crime join name bad least.",
+        "bio": "Doctor view they level level. Better feel foot bag stay today recently."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
