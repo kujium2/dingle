@@ -1,0 +1,25 @@
+{
+    "name": "William Miller",
+    "age": 43,
+    "address": {
+        "street": "Patrick Brooks",
+        "city": "Lake Raymondville",
+        "state": "New Mexico",
+        "zip": "42775"
+    },
+    "contact": {
+        "phone": "936-478-3599x6569",
+        "servicePhone": "800216496"
+    },
+    "birthday": "1982-16-03",
+    "ip": "36.182.7.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Against kind like light accept. Worry heart woman hospital which.\nDrug run wrong soon firm seat edge administration. Bring pressure training these ahead. Her down race.",
+        "bio": "Discover late student store. Smile join ball dog here and. Floor leave agree old day increase success director."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
