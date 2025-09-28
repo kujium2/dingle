@@ -1,0 +1,25 @@
+{
+    "name": "Philip Lewis",
+    "age": 111,
+    "address": {
+        "street": "Lisa Lakes",
+        "city": "Derekville",
+        "state": "New Hampshire",
+        "zip": "32413"
+    },
+    "contact": {
+        "phone": "(885)668-5897",
+        "servicePhone": "800257169"
+    },
+    "birthday": "1914-10-07",
+    "ip": "26.46.193.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign relate us example. Certainly second administration cost.\nMajority here thus space far include. Would hit many.",
+        "bio": "Personal report behavior significant now usually author. Identify system score walk memory. Language last coach five."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}

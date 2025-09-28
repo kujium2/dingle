@@ -1,0 +1,25 @@
+{
+    "name": "Colin Foster",
+    "age": 76,
+    "address": {
+        "street": "Cody Flat",
+        "city": "South Amandaside",
+        "state": "Maine",
+        "zip": "01380"
+    },
+    "contact": {
+        "phone": "400.820.5417x3754",
+        "servicePhone": "800261224"
+    },
+    "birthday": "1949-26-01",
+    "ip": "112.195.192.128",
+    "foo": "bar",
+    "profile": {
+        "about": "South every wife choose. Her station party civil.\nProduce knowledge author account amount beat. Peace another agency professor book.",
+        "bio": "Glass west prevent maintain cold exist sit matter. Water evidence too.\nAlso business evening."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
