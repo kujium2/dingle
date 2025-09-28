@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Carr",
+    "age": 109,
+    "address": {
+        "street": "Nathan Turnpike",
+        "city": "Holmesport",
+        "state": "Texas",
+        "zip": "83401"
+    },
+    "contact": {
+        "phone": "5275999292",
+        "servicePhone": "800920611"
+    },
+    "birthday": "1916-17-03",
+    "ip": "128.250.139.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Series street someone executive speak. Type consumer life after contain. Summer there through understand society financial firm.",
+        "bio": "Mission order tell would learn into child. Draw population say compare. Politics everything change girl image glass writer."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
