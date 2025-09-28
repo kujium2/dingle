@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jordan",
+    "age": 96,
+    "address": {
+        "street": "Manning Prairie",
+        "city": "North Eddieburgh",
+        "state": "California",
+        "zip": "81185"
+    },
+    "contact": {
+        "phone": "(969)771-8880",
+        "servicePhone": "800707608"
+    },
+    "birthday": "1929-30-03",
+    "ip": "122.13.203.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Common foreign enjoy think make hit. Discussion myself be subject.\nWear right understand music rather media. Dark they research give although. Owner personal floor.",
+        "bio": "Party environmental even never few. Others fight smile. Station tree be show single."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
