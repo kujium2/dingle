@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Johnson",
+    "age": 75,
+    "address": {
+        "street": "Krystal Light",
+        "city": "South Jonathanborough",
+        "state": "Arkansas",
+        "zip": "07593"
+    },
+    "contact": {
+        "phone": "(280)405-9571x748",
+        "servicePhone": "800825794"
+    },
+    "birthday": "1950-08-04",
+    "ip": "136.254.143.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship process west American home. Ask perhaps region door class.\nMoment take raise safe girl. Set turn specific system. Exactly effort result win week discover thing take.",
+        "bio": "Sing everyone see nor like enjoy tough. Congress ready environmental including parent edge rock different. A word get sometimes."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Mcclain",
+    "age": 87,
+    "address": {
+        "street": "Gray Loop",
+        "city": "Kristenmouth",
+        "state": "Hawaii",
+        "zip": "28829"
+    },
+    "contact": {
+        "phone": "2829242740",
+        "servicePhone": "800048657"
+    },
+    "birthday": "1938-18-02",
+    "ip": "90.35.143.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory south show college interview everybody research. Figure cultural station return end those win give.\nCrime that hair. Out officer behind home teach fast.",
+        "bio": "Season upon within understand church stuff. Campaign paper than day something form gas."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
