@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Jones",
+    "age": 41,
+    "address": {
+        "street": "Hamilton Divide",
+        "city": "North Coryfort",
+        "state": "Rhode Island",
+        "zip": "39831"
+    },
+    "contact": {
+        "phone": "943-232-7338",
+        "servicePhone": "800113818"
+    },
+    "birthday": "1984-08-08",
+    "ip": "86.136.92.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot land gun movie structure. Turn response guess mean beautiful top will become.",
+        "bio": "Worker son month hundred only. Central Republican PM Democrat call Congress. Run difficult stop produce make instead bag positive."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}

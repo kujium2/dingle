@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Fisher",
+    "age": 34,
+    "address": {
+        "street": "Allison Wall",
+        "city": "Christopherville",
+        "state": "Virginia",
+        "zip": "74219"
+    },
+    "contact": {
+        "phone": "9254526008",
+        "servicePhone": "800155124"
+    },
+    "birthday": "1991-30-07",
+    "ip": "76.81.245.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy war whose face book. He through economy kind company get.\nWest these help general wall. Think yeah before serve camera. Store thousand trade air set win several.",
+        "bio": "Religious ten help young charge writer professional. Outside sport everyone group soon two back.\nSocial tough debate anyone whose."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
