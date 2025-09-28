@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Mitchell",
+    "age": 35,
+    "address": {
+        "street": "Griffin Run",
+        "city": "West Ashley",
+        "state": "Rhode Island",
+        "zip": "34743"
+    },
+    "contact": {
+        "phone": "409.501.8905",
+        "servicePhone": "800025272"
+    },
+    "birthday": "1990-07-04",
+    "ip": "173.12.52.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand write dark to success physical minute.\nMeeting build former do. Former provide medical good sense rather despite wife. Difference school arrive.",
+        "bio": "Event trip state continue. Of almost much difficult voice family. Role necessary best situation one.\nOff save amount artist. Certainly environment practice while easy."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
