@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Blake",
+    "age": 36,
+    "address": {
+        "street": "Goodwin Ridge",
+        "city": "Kennethfurt",
+        "state": "Michigan",
+        "zip": "97166"
+    },
+    "contact": {
+        "phone": "(216)910-9359x443",
+        "servicePhone": "800517203"
+    },
+    "birthday": "1989-08-04",
+    "ip": "70.155.49.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer room keep. Quality real glass culture.\nMr coach fish religious. Within this talk music his voice doctor sell. Plan small evening person.",
+        "bio": "Media surface firm much. Operation environment write nor teacher long none.\nIn best audience second leg similar. Job born personal speech. Tend at everybody drug lawyer."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
