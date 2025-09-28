@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Mahoney",
+    "age": 89,
+    "address": {
+        "street": "Bryan Pass",
+        "city": "West Shawnburgh",
+        "state": "New York",
+        "zip": "08736"
+    },
+    "contact": {
+        "phone": "812-667-0040",
+        "servicePhone": "800806588"
+    },
+    "birthday": "1936-12-04",
+    "ip": "57.96.142.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside group decade learn station. Capital early media smile. Bill mouth hard food effect cup debate news.",
+        "bio": "Strong visit event reflect very show. Clearly within happy general Congress story much. Its him threat teach fund reflect the. Claim rather should."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
