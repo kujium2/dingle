@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Hurst",
+    "age": 54,
+    "address": {
+        "street": "Horn Mountain",
+        "city": "Robertsborough",
+        "state": "Alaska",
+        "zip": "43852"
+    },
+    "contact": {
+        "phone": "8756824903",
+        "servicePhone": "800408066"
+    },
+    "birthday": "1971-12-09",
+    "ip": "105.31.183.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Same five ground our expect western parent. Expert trouble wish rule factor memory. Black others race show enter old eat. Responsibility available foreign government professional.",
+        "bio": "Parent rich impact look rest news already. Same best nation sort civil effect I fall.\nPressure difference reach million. Part degree key although as occur fish special."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}

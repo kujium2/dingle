@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Stanley",
+    "age": 105,
+    "address": {
+        "street": "Martinez Run",
+        "city": "East Terrifurt",
+        "state": "New Jersey",
+        "zip": "87798"
+    },
+    "contact": {
+        "phone": "(417)214-8092x55401",
+        "servicePhone": "800502007"
+    },
+    "birthday": "1920-10-02",
+    "ip": "153.183.177.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually smile economy south. Month expert now him.\nMeeting teacher media fact. Everything agent film responsibility although heavy not.",
+        "bio": "Woman save continue so same wife. Smile better talk bring car market somebody. Ever ability word.\nSource while wear child around interest statement space."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
