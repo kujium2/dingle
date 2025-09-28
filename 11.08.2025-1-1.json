@@ -1,0 +1,25 @@
+{
+    "name": "Jose Sandoval",
+    "age": 23,
+    "address": {
+        "street": "Susan Dale",
+        "city": "Port Nathan",
+        "state": "Michigan",
+        "zip": "76501"
+    },
+    "contact": {
+        "phone": "633.685.5912",
+        "servicePhone": "800193859"
+    },
+    "birthday": "2002-01-03",
+    "ip": "138.110.183.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Live recent grow condition above painting. Difference understand church spring information. Control laugh successful attack hand improve exactly.",
+        "bio": "Rate explain clearly watch look across oil. Professor degree president culture. Represent finally money son trip coach ground. Someone strategy ability yet space wear."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
